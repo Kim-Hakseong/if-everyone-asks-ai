@@ -1,0 +1,12 @@
+node_modules/
+.raw/
+.wrangler/
+.tmp/
+__pycache__/
+.dev.vars
+.venv/
+data/raw/
+data/tmp/
+cache/
+server-data/
+sim/seoul/x/

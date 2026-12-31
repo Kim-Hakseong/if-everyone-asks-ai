@@ -1,0 +1,9 @@
+// 배포한 저장소(KV)에 AI가 부른 이름과 출처를 올리고, 키를 비밀값으로 넣습니다. 이 자료는 정적 파일로 공개하지 않습니다.
+//   node dev/seed.mjs            배포한 곳에
+//   node dev/seed.mjs --no-key   키는 넣지 않는다(새 주를 서버가 읽지 않는다)
+//   node dev/seed.mjs --local    이 컴퓨터의 wrangler dev 저장소에
+import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs"; import { spawnSync } from "node:child_process"; import os from "node:os"; import path from "node:path";
+const FROM = process.env.SERVER_DATA || path.resolve(import.meta.dirname, "../../server-data"), args = process.argv.slice(2), noKey = args.includes("--no-key"), extra = args.filter((a) => a !== "--no-key"), local = extra.includes("--local"), run = (args, input) => spawnSync("npx", ["--yes", "wrangler@4", ...args], { input, stdio: [input ? "pipe" : "inherit", "inherit", "inherit"], cwd: path.resolve(import.meta.dirname, "..") }).status ?? 1;
+const rows = ["named", "sources"].flatMap((k) => (existsSync(path.join(FROM, k)) ? readdirSync(path.join(FROM, k)).filter((f) => f.endsWith(".json")).map((f) => ({ key: `${k}:${f.slice(0, -5)}`, value: readFileSync(path.join(FROM, k, f), "utf8") })) : [])); if (!rows.length) { console.error(`${FROM}에 올릴 자료가 없습니다.`); process.exit(1); }
+const dir = mkdtempSync(path.join(os.tmpdir(), "seed-")), file = path.join(dir, "kv.json"); writeFileSync(file, JSON.stringify(rows)); const a = run(["kv", "bulk", "put", file, "--binding", "STORE", ...(local ? extra : ["--remote", ...extra])]); rmSync(dir, { recursive: true }); if (a) process.exit(a);
+if (!local && !noKey) { const f = path.join(os.homedir(), ".genrank_key"), key = process.env.GENRANK_API_KEY || (existsSync(f) ? readFileSync(f, "utf8").trim() : ""); if (!key) { console.error("키가 없어 매주 새로 읽는 일은 하지 않습니다. 화면은 지금 자료로 돌아갑니다."); process.exit(0); } process.exit(run(["secret", "put", "GENRANK_API_KEY"], key)); }

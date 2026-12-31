@@ -1,0 +1,2460 @@
+[
+{
+"id": 0,
+"key": "places-cafes",
+"name": "카페 및 베이커리",
+"genrank": true,
+"shops": 148275,
+"pool": [
+0
+],
+"rule": "I21201 카페 + I21001 빵/도넛",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/places-cafes",
+"reg": [
+"카페",
+"빵/도넛"
+],
+"tax": 118322,
+"join": {
+"districts": 67,
+"names": 2327,
+"share_names": 0.635,
+"share_votes": 0.64,
+"use": "care"
+}
+},
+{
+"id": 1,
+"key": "places-dining",
+"name": "식당",
+"genrank": true,
+"shops": 225960,
+"pool": [
+1,
+2,
+3,
+4,
+5
+],
+"rule": "I2 음식 중 아래 네 갈래와 카페·빵·구내식당을 뺀 나머지(간이음식·주점·동남아·뷔페)",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/places-dining",
+"reg": [
+"요리 주점",
+"김밥/만두/분식",
+"치킨",
+"일반 유흥 주점",
+"피자",
+"생맥주 전문",
+"떡/한과",
+"그 외 기타 간이 음식점",
+"베트남식 전문",
+"버거",
+"토스트/샌드위치/샐러드",
+"뷔페"
+],
+"join": {
+"districts": 67,
+"names": 3188,
+"share_names": 0.706,
+"share_votes": 0.716,
+"use": "care"
+}
+},
+{
+"id": 2,
+"key": "places-dining-korean",
+"name": "한식당",
+"genrank": true,
+"shops": 348646,
+"pool": [
+2
+],
+"rule": "I201 한식",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/places-dining-korean",
+"reg": [
+"백반/한정식",
+"돼지고기 구이/찜",
+"국/탕/찌개류",
+"국수/칼국수",
+"횟집",
+"해산물 구이/찜",
+"닭/오리고기 구이/찜",
+"족발/보쌈",
+"곱창 전골/구이",
+"소고기 구이/찜",
+"냉면/밀면",
+"기타 한식 음식점"
+],
+"tax": 402108,
+"join": {
+"districts": 51,
+"names": 1874,
+"share_names": 0.678,
+"share_votes": 0.701,
+"use": "care"
+}
+},
+{
+"id": 3,
+"key": "places-dining-chinese",
+"name": "중식당",
+"genrank": true,
+"shops": 30778,
+"pool": [
+3
+],
+"rule": "I202 중식",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/places-dining-chinese",
+"reg": [
+"중국집",
+"마라탕/훠궈"
+],
+"tax": 28548,
+"join": {
+"districts": 38,
+"names": 1107,
+"share_names": 0.725,
+"share_votes": 0.754,
+"use": "care"
+}
+},
+{
+"id": 4,
+"key": "places-dining-japanese",
+"name": "일식당",
+"genrank": true,
+"shops": 24103,
+"pool": [
+4
+],
+"rule": "I203 일식",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/places-dining-japanese",
+"reg": [
+"일식 회/초밥",
+"일식 카레/돈가스/덮밥",
+"일식 면 요리",
+"기타 일식 음식점"
+],
+"tax": 23540,
+"join": {
+"districts": 29,
+"names": 1023,
+"share_names": 0.728,
+"share_votes": 0.737,
+"use": "care"
+}
+},
+{
+"id": 5,
+"key": "places-dining-western",
+"name": "양식당",
+"genrank": true,
+"shops": 22912,
+"pool": [
+5
+],
+"rule": "I204 서양식",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/places-dining-western",
+"reg": [
+"경양식",
+"파스타/스테이크",
+"기타 서양식 음식점",
+"패밀리레스토랑"
+],
+"join": {
+"districts": 39,
+"names": 1155,
+"share_names": 0.732,
+"share_votes": 0.755,
+"use": "care"
+}
+},
+{
+"id": 6,
+"key": "places-study-cafes",
+"name": "스터디카페 및 독서실",
+"genrank": true,
+"shops": 10678,
+"pool": [
+6
+],
+"rule": "R10202 독서실/스터디 카페",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/places-study-cafes",
+"reg": [
+"독서실/스터디 카페"
+],
+"join": {
+"districts": 53,
+"names": 1584,
+"share_names": 0.597,
+"share_votes": 0.621,
+"use": "care"
+}
+},
+{
+"id": 7,
+"key": "places-campsites",
+"name": "캠핑장 및 글램핑",
+"genrank": true,
+"shops": 2635,
+"pool": [
+7
+],
+"rule": "I10104 캠핑/글램핑",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/places-campsites",
+"reg": [
+"캠핑/글램핑"
+],
+"join": {
+"districts": 38,
+"names": 622,
+"share_names": 0.233,
+"share_votes": 0.246,
+"use": "no"
+}
+},
+{
+"id": 8,
+"key": "places-golf-courses",
+"name": "골프장",
+"genrank": true,
+"shops": 0,
+"pool": [
+8
+],
+"rule": "등록부에 골프장 업종이 없음",
+"coverage": "none",
+"url": "https://www.genrank.com/ko-kr/c/places-golf-courses",
+"reg": [],
+"join": {
+"districts": 30,
+"names": 576,
+"share_names": 0.08,
+"share_votes": 0.062,
+"use": "no"
+}
+},
+{
+"id": 9,
+"key": "services-beauty-hair",
+"name": "미용실",
+"genrank": true,
+"shops": 109194,
+"pool": [
+9
+],
+"rule": "S20701 중 KSIC S96111(이용업)을 뺀 것",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-beauty-hair",
+"reg": [
+"미용실"
+],
+"tax": 118844,
+"join": {
+"districts": 65,
+"names": 1860,
+"share_names": 0.673,
+"share_votes": 0.688,
+"use": "care"
+}
+},
+{
+"id": 10,
+"key": "services-beauty-barber",
+"name": "바버샵",
+"genrank": true,
+"shops": 10714,
+"pool": [
+10
+],
+"rule": "KSIC S96111 이용업",
+"coverage": "broad: 일반 이발소 포함",
+"url": "https://www.genrank.com/ko-kr/c/services-beauty-barber",
+"reg": [
+"미용실"
+],
+"tax": 12191,
+"join": {
+"districts": 54,
+"names": 861,
+"share_names": 0.627,
+"share_votes": 0.672,
+"use": "care"
+}
+},
+{
+"id": 11,
+"key": "services-beauty-nails",
+"name": "네일샵",
+"genrank": true,
+"shops": 26912,
+"pool": [
+11
+],
+"rule": "S20703 네일숍",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-beauty-nails",
+"reg": [
+"네일숍"
+],
+"join": {
+"districts": 56,
+"names": 1644,
+"share_names": 0.698,
+"share_votes": 0.71,
+"use": "care"
+}
+},
+{
+"id": 12,
+"key": "services-beauty-skincare",
+"name": "에스테틱 및 피부관리샵",
+"genrank": true,
+"shops": 33129,
+"pool": [
+12
+],
+"rule": "S20702 피부 관리실(왁싱·속눈썹 상호 제외)",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-beauty-skincare",
+"reg": [
+"피부 관리실"
+],
+"join": {
+"districts": 59,
+"names": 1714,
+"share_names": 0.715,
+"share_votes": 0.733,
+"use": "care"
+}
+},
+{
+"id": 13,
+"key": "services-beauty-waxing",
+"name": "왁싱",
+"genrank": true,
+"shops": 2142,
+"pool": [
+12,
+13
+],
+"rule": "S20702/S20703/S20803 중 상호에 왁싱",
+"coverage": "name keyword",
+"url": "https://www.genrank.com/ko-kr/c/services-beauty-waxing",
+"reg": [
+"피부 관리실",
+"네일숍"
+],
+"join": {
+"districts": 57,
+"names": 1243,
+"share_names": 0.562,
+"share_votes": 0.614,
+"use": "care"
+}
+},
+{
+"id": 14,
+"key": "services-beauty-lashes",
+"name": "속눈썹 및 반영구",
+"genrank": true,
+"shops": 1981,
+"pool": [
+11,
+12,
+14
+],
+"rule": "S207 중 상호에 속눈썹·래쉬·반영구",
+"coverage": "name keyword",
+"url": "https://www.genrank.com/ko-kr/c/services-beauty-lashes",
+"reg": [
+"피부 관리실",
+"네일숍",
+"미용실"
+],
+"join": {
+"districts": 3,
+"names": 72,
+"share_names": 0.361,
+"share_votes": 0.395,
+"use": "no"
+}
+},
+{
+"id": 15,
+"key": "services-beauty-tattoo",
+"name": "타투 및 피어싱 스튜디오",
+"genrank": true,
+"shops": 31,
+"pool": [
+12,
+15
+],
+"rule": "S2 중 상호에 타투·문신·피어싱",
+"coverage": "name keyword, very incomplete",
+"url": "https://www.genrank.com/ko-kr/c/services-beauty-tattoo",
+"reg": [
+"피부 관리실"
+],
+"join": {
+"districts": 21,
+"names": 351,
+"share_names": 0.094,
+"share_votes": 0.118,
+"use": "no"
+}
+},
+{
+"id": 16,
+"key": "services-beauty-spa",
+"name": "스파 및 마사지",
+"genrank": true,
+"shops": 15920,
+"pool": [
+12,
+16
+],
+"rule": "S20802 마사지/안마 + S20801 목욕탕/사우나 + S20803 체형/비만 관리",
+"coverage": "broad",
+"url": "https://www.genrank.com/ko-kr/c/services-beauty-spa",
+"reg": [
+"체형/비만 관리",
+"마사지/안마",
+"목욕탕/사우나"
+],
+"join": {
+"districts": 62,
+"names": 1948,
+"share_names": 0.328,
+"share_votes": 0.332,
+"use": "no"
+}
+},
+{
+"id": 17,
+"key": "services-fitness-gyms",
+"name": "헬스장",
+"genrank": true,
+"shops": 14075,
+"pool": [
+17,
+18
+],
+"rule": "R10307 헬스장 + R10306 종합 스포츠시설(PT 상호 제외)",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-fitness-gyms",
+"reg": [
+"헬스장",
+"종합 스포츠시설"
+],
+"tax": 14102,
+"join": {
+"districts": 61,
+"names": 1724,
+"share_names": 0.594,
+"share_votes": 0.632,
+"use": "care"
+}
+},
+{
+"id": 18,
+"key": "services-fitness-pt",
+"name": "PT 스튜디오",
+"genrank": true,
+"shops": 2380,
+"pool": [
+17,
+18
+],
+"rule": "R103 중 상호에 PT·피티·퍼스널·트레이닝",
+"coverage": "name keyword",
+"url": "https://www.genrank.com/ko-kr/c/services-fitness-pt",
+"reg": [
+"헬스장",
+"기타 스포츠시설 운영업",
+"종합 스포츠시설"
+],
+"join": {
+"districts": 47,
+"names": 1266,
+"share_names": 0.629,
+"share_votes": 0.641,
+"use": "care"
+}
+},
+{
+"id": 19,
+"key": "services-fitness-yoga",
+"name": "요가 및 필라테스 스튜디오",
+"genrank": true,
+"shops": 21870,
+"pool": [
+19
+],
+"rule": "P10603 요가/필라테스 학원",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-fitness-yoga",
+"reg": [
+"요가/필라테스 학원"
+],
+"join": {
+"districts": 60,
+"names": 1599,
+"share_names": 0.627,
+"share_votes": 0.651,
+"use": "care"
+}
+},
+{
+"id": 20,
+"key": "services-fitness-golf",
+"name": "골프연습장 및 스크린골프",
+"genrank": true,
+"shops": 11414,
+"pool": [
+20
+],
+"rule": "R10311 골프 연습장",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-fitness-golf",
+"reg": [
+"골프 연습장"
+],
+"tax": 10774,
+"join": {
+"districts": 33,
+"names": 847,
+"share_names": 0.553,
+"share_votes": 0.559,
+"use": "no"
+}
+},
+{
+"id": 21,
+"key": "services-fitness-martial-arts",
+"name": "태권도장 및 무술 도장",
+"genrank": true,
+"shops": 11891,
+"pool": [
+21
+],
+"rule": "P10601 태권도/무술학원",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-fitness-martial-arts",
+"reg": [
+"태권도/무술학원"
+],
+"join": {
+"districts": 15,
+"names": 402,
+"share_names": 0.56,
+"share_votes": 0.596,
+"use": "no"
+}
+},
+{
+"id": 22,
+"key": "services-pets-vets",
+"name": "동물병원",
+"genrank": true,
+"shops": 4684,
+"pool": [
+22
+],
+"rule": "M11101 동물병원",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-pets-vets",
+"reg": [
+"동물병원"
+],
+"tax": 5027,
+"join": {
+"districts": 54,
+"names": 1055,
+"share_names": 0.785,
+"share_votes": 0.829,
+"use": "yes"
+}
+},
+{
+"id": 23,
+"key": "services-pets-grooming",
+"name": "반려동물 미용",
+"genrank": true,
+"shops": 302,
+"pool": [
+23,
+115
+],
+"rule": "G22001 애완동물/애완용품 소매업 중 상호에 미용·살롱·그루밍",
+"coverage": "poor: 등록부에 미용 업종이 없음",
+"url": "https://www.genrank.com/ko-kr/c/services-pets-grooming",
+"reg": [
+"애완동물/애완용품 소매업"
+],
+"join": {
+"districts": 41,
+"names": 1008,
+"share_names": 0.193,
+"share_votes": 0.201,
+"use": "no"
+}
+},
+{
+"id": 24,
+"key": "services-pets-boarding",
+"name": "반려동물 호텔 및 펫시팅",
+"genrank": true,
+"shops": 42,
+"pool": [
+23,
+24,
+115
+],
+"rule": "G22001 중 상호에 호텔·유치원",
+"coverage": "poor",
+"url": "https://www.genrank.com/ko-kr/c/services-pets-boarding",
+"reg": [
+"애완동물/애완용품 소매업"
+],
+"join": {
+"districts": 31,
+"names": 662,
+"share_names": 0.153,
+"share_votes": 0.168,
+"use": "no"
+}
+},
+{
+"id": 25,
+"key": "services-pets-funeral",
+"name": "반려동물 장례",
+"genrank": true,
+"shops": 0,
+"pool": [
+25
+],
+"rule": "등록부에 없음",
+"coverage": "none",
+"url": "https://www.genrank.com/ko-kr/c/services-pets-funeral",
+"reg": [],
+"join": {
+"districts": 2,
+"names": 11,
+"share_names": 0.0,
+"share_votes": 0.0,
+"use": "no"
+}
+},
+{
+"id": 26,
+"key": "services-realestate-agents",
+"name": "부동산 중개업소",
+"genrank": true,
+"shops": 99958,
+"pool": [
+26
+],
+"rule": "L10203 부동산 중개/대리업",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-realestate-agents",
+"reg": [
+"부동산 중개/대리업"
+],
+"tax": 136968,
+"join": {
+"districts": 54,
+"names": 1438,
+"share_names": 0.648,
+"share_votes": 0.656,
+"use": "care"
+}
+},
+{
+"id": 27,
+"key": "services-professional-accounting",
+"name": "세무회계 사무소",
+"genrank": true,
+"shops": 16881,
+"pool": [
+27
+],
+"rule": "M10401 공인회계사 + M10402 세무사 + M10499",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-professional-accounting",
+"reg": [
+"세무사",
+"공인회계사",
+"기타 회계 관련 서비스업"
+],
+"tax": 18011,
+"join": {
+"districts": 41,
+"names": 1311,
+"share_names": 0.487,
+"share_votes": 0.528,
+"use": "no"
+}
+},
+{
+"id": 28,
+"key": "services-professional-labor",
+"name": "노무법인 및 공인노무사",
+"genrank": true,
+"shops": 1751,
+"pool": [
+28
+],
+"rule": "M10307 공인노무사",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-professional-labor",
+"reg": [
+"공인노무사"
+],
+"tax": 1946,
+"join": {
+"districts": 16,
+"names": 336,
+"share_names": 0.28,
+"share_votes": 0.303,
+"use": "no"
+}
+},
+{
+"id": 29,
+"key": "services-professional-architecture",
+"name": "건축 설계사무소",
+"genrank": true,
+"shops": 21128,
+"pool": [
+29
+],
+"rule": "M10901 건축 설계",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-professional-architecture",
+"reg": [
+"건축 설계 및 관련 서비스업"
+],
+"join": {
+"districts": 2,
+"names": 62,
+"share_names": 0.823,
+"share_votes": 0.847,
+"use": "yes, few names yet"
+}
+},
+{
+"id": 30,
+"key": "services-legal",
+"name": "법률 서비스",
+"genrank": true,
+"shops": 9069,
+"pool": [
+30
+],
+"rule": "M10301 변호사",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-legal",
+"reg": [
+"변호사"
+],
+"tax": 9849,
+"join": {
+"districts": 40,
+"names": 930,
+"share_names": 0.418,
+"share_votes": 0.443,
+"use": "no"
+}
+},
+{
+"id": 31,
+"key": "services-legal-scriveners",
+"name": "법무사",
+"genrank": true,
+"shops": 7243,
+"pool": [
+31
+],
+"rule": "M10303 법무사",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-legal-scriveners",
+"reg": [
+"법무사"
+],
+"tax": 7538,
+"join": {
+"districts": 38,
+"names": 596,
+"share_names": 0.599,
+"share_votes": 0.636,
+"use": "care"
+}
+},
+{
+"id": 32,
+"key": "services-legal-divorce",
+"name": "이혼 및 가사 전문 변호사",
+"genrank": true,
+"shops": 0,
+"pool": [
+30,
+32
+],
+"rule": "변호사와 같은 집단",
+"coverage": "shared",
+"url": "https://www.genrank.com/ko-kr/c/services-legal-divorce",
+"reg": [],
+"join": {
+"districts": 21,
+"names": 382,
+"share_names": 0.45,
+"share_votes": 0.504,
+"use": "no"
+}
+},
+{
+"id": 33,
+"key": "services-legal-criminal",
+"name": "형사 전문 변호사",
+"genrank": true,
+"shops": 0,
+"pool": [
+30,
+33
+],
+"rule": "변호사와 같은 집단",
+"coverage": "shared",
+"url": "https://www.genrank.com/ko-kr/c/services-legal-criminal",
+"reg": [],
+"join": {
+"districts": 12,
+"names": 244,
+"share_names": 0.43,
+"share_votes": 0.426,
+"use": "no"
+}
+},
+{
+"id": 34,
+"key": "services-legal-personal-injury",
+"name": "교통사고 및 손해배상 변호사",
+"genrank": true,
+"shops": 0,
+"pool": [
+30,
+34
+],
+"rule": "변호사와 같은 집단",
+"coverage": "shared",
+"url": "https://www.genrank.com/ko-kr/c/services-legal-personal-injury",
+"reg": [],
+"join": {
+"districts": 6,
+"names": 78,
+"share_names": 0.5,
+"share_votes": 0.539,
+"use": "no"
+}
+},
+{
+"id": 35,
+"key": "services-legal-bankruptcy",
+"name": "개인회생 및 파산",
+"genrank": true,
+"shops": 0,
+"pool": [
+30,
+31,
+35
+],
+"rule": "변호사·법무사와 같은 집단",
+"coverage": "shared",
+"url": "https://www.genrank.com/ko-kr/c/services-legal-bankruptcy",
+"reg": [],
+"join": {
+"districts": 4,
+"names": 86,
+"share_names": 0.43,
+"share_votes": 0.465,
+"use": "no"
+}
+},
+{
+"id": 36,
+"key": "services-legal-realestate",
+"name": "부동산 및 임대차 분쟁",
+"genrank": true,
+"shops": 0,
+"pool": [
+30,
+36
+],
+"rule": "변호사와 같은 집단",
+"coverage": "shared",
+"url": "https://www.genrank.com/ko-kr/c/services-legal-realestate",
+"reg": [],
+"join": {
+"districts": 4,
+"names": 76,
+"share_names": 0.461,
+"share_votes": 0.457,
+"use": "no"
+}
+},
+{
+"id": 37,
+"key": "services-legal-school-violence",
+"name": "학교폭력",
+"genrank": true,
+"shops": 0,
+"pool": [
+30,
+37
+],
+"rule": "변호사와 같은 집단",
+"coverage": "shared",
+"url": "https://www.genrank.com/ko-kr/c/services-legal-school-violence",
+"reg": [],
+"join": {
+"districts": 2,
+"names": 32,
+"share_names": 0.531,
+"share_votes": 0.625,
+"use": "care, few names yet"
+}
+},
+{
+"id": 38,
+"key": "services-legal-estate",
+"name": "상속 및 유언 전문 변호사",
+"genrank": true,
+"shops": 0,
+"pool": [
+30,
+31,
+38
+],
+"rule": "변호사·법무사와 같은 집단",
+"coverage": "shared",
+"url": "https://www.genrank.com/ko-kr/c/services-legal-estate",
+"reg": [],
+"join": {
+"districts": 1,
+"names": 26,
+"share_names": 0.5,
+"share_votes": 0.515,
+"use": "no"
+}
+},
+{
+"id": 39,
+"key": "services-education-math",
+"name": "수학학원",
+"genrank": true,
+"shops": 18723,
+"pool": [
+39,
+105
+],
+"rule": "P1 중 상호에 수학·매쓰",
+"coverage": "name keyword",
+"url": "https://www.genrank.com/ko-kr/c/services-education-math",
+"reg": [
+"입시·교과학원",
+"외국어학원",
+"교육컨설팅업",
+"기타 교육지원 서비스업",
+"그 외 기타 교육기관",
+"전문자격/고시학원",
+"레크리에이션 교육기관",
+"음악학원",
+"기타 기술/직업 훈련학원"
+],
+"join": {
+"districts": 40,
+"names": 1258,
+"share_names": 0.494,
+"share_votes": 0.501,
+"use": "no"
+}
+},
+{
+"id": 40,
+"key": "services-education-english",
+"name": "영어학원",
+"genrank": true,
+"shops": 20202,
+"pool": [
+40,
+41,
+105
+],
+"rule": "P1 중 상호에 영어·잉글리시·어학",
+"coverage": "name keyword",
+"url": "https://www.genrank.com/ko-kr/c/services-education-english",
+"reg": [
+"입시·교과학원",
+"외국어학원",
+"교육컨설팅업",
+"기타 교육지원 서비스업",
+"그 외 기타 교육기관",
+"전문자격/고시학원",
+"음악학원",
+"기타 기술/직업 훈련학원",
+"레크리에이션 교육기관"
+],
+"join": {
+"districts": 46,
+"names": 1516,
+"share_names": 0.408,
+"share_votes": 0.398,
+"use": "no"
+}
+},
+{
+"id": 41,
+"key": "services-education-language",
+"name": "외국어학원",
+"genrank": true,
+"shops": 1607,
+"pool": [
+40,
+41
+],
+"rule": "P10615 외국어학원(영어 상호 제외)",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-education-language",
+"reg": [
+"외국어학원"
+],
+"join": {
+"districts": 7,
+"names": 138,
+"share_names": 0.319,
+"share_votes": 0.412,
+"use": "no"
+}
+},
+{
+"id": 42,
+"key": "services-education-music",
+"name": "음악학원",
+"genrank": true,
+"shops": 15743,
+"pool": [
+42
+],
+"rule": "P10609 음악학원",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-education-music",
+"reg": [
+"음악학원"
+],
+"join": {
+"districts": 7,
+"names": 183,
+"share_names": 0.546,
+"share_votes": 0.596,
+"use": "no"
+}
+},
+{
+"id": 43,
+"key": "services-education-art",
+"name": "미술학원",
+"genrank": true,
+"shops": 9239,
+"pool": [
+43
+],
+"rule": "P10611 미술학원",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-education-art",
+"reg": [
+"미술학원"
+],
+"join": {
+"districts": 33,
+"names": 981,
+"share_names": 0.503,
+"share_votes": 0.51,
+"use": "no"
+}
+},
+{
+"id": 44,
+"key": "services-education-driving",
+"name": "운전면허학원",
+"genrank": true,
+"shops": 730,
+"pool": [
+44
+],
+"rule": "P10623 운전학원",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-education-driving",
+"reg": [
+"운전학원"
+],
+"join": {
+"districts": 42,
+"names": 471,
+"share_names": 0.255,
+"share_votes": 0.446,
+"use": "no"
+}
+},
+{
+"id": 45,
+"key": "services-education-certification",
+"name": "공무원 및 자격증 학원",
+"genrank": true,
+"shops": 15522,
+"pool": [
+45
+],
+"rule": "P10617 전문자격/고시학원 + P10625 기타 기술/직업 훈련학원",
+"coverage": "broad",
+"url": "https://www.genrank.com/ko-kr/c/services-education-certification",
+"reg": [
+"기타 기술/직업 훈련학원",
+"전문자격/고시학원"
+],
+"join": {
+"districts": 7,
+"names": 77,
+"share_names": 0.26,
+"share_votes": 0.359,
+"use": "no"
+}
+},
+{
+"id": 46,
+"key": "services-education-study-abroad",
+"name": "유학원",
+"genrank": true,
+"shops": 627,
+"pool": [
+46
+],
+"rule": "P107 중 상호에 유학",
+"coverage": "name keyword",
+"url": "https://www.genrank.com/ko-kr/c/services-education-study-abroad",
+"reg": [
+"기타 교육지원 서비스업",
+"교육컨설팅업"
+],
+"join": {
+"districts": 2,
+"names": 40,
+"share_names": 0.525,
+"share_votes": 0.536,
+"use": "no"
+}
+},
+{
+"id": 47,
+"key": "services-auto-repair",
+"name": "자동차 정비소",
+"genrank": true,
+"shops": 37807,
+"pool": [
+47
+],
+"rule": "S20301 자동차 정비소",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-auto-repair",
+"reg": [
+"자동차 정비소"
+],
+"tax": 49738,
+"join": {
+"districts": 30,
+"names": 1051,
+"share_names": 0.475,
+"share_votes": 0.493,
+"use": "no"
+}
+},
+{
+"id": 48,
+"key": "services-auto-wash",
+"name": "세차 및 디테일링",
+"genrank": true,
+"shops": 14224,
+"pool": [
+48
+],
+"rule": "S20302 자동차 세차장",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-auto-wash",
+"reg": [
+"자동차 세차장"
+],
+"join": {
+"districts": 45,
+"names": 1205,
+"share_names": 0.526,
+"share_votes": 0.532,
+"use": "no"
+}
+},
+{
+"id": 49,
+"key": "services-auto-tires",
+"name": "타이어 전문점",
+"genrank": true,
+"shops": 1765,
+"pool": [
+47,
+49
+],
+"rule": "G20201 타이어 소매업",
+"coverage": "low coverage",
+"url": "https://www.genrank.com/ko-kr/c/services-auto-tires",
+"reg": [
+"타이어 소매업"
+],
+"join": {
+"districts": 39,
+"names": 980,
+"share_names": 0.339,
+"share_votes": 0.368,
+"use": "no"
+}
+},
+{
+"id": 50,
+"key": "services-auto-dealers",
+"name": "자동차 딜러 및 매매상사",
+"genrank": true,
+"shops": 0,
+"pool": [
+50
+],
+"rule": "등록부에 자동차 판매 업종이 없음",
+"coverage": "none",
+"url": "https://www.genrank.com/ko-kr/c/services-auto-dealers",
+"reg": [],
+"join": {
+"districts": 32,
+"names": 812,
+"share_names": 0.041,
+"share_votes": 0.049,
+"use": "no"
+}
+},
+{
+"id": 51,
+"key": "services-health-dental",
+"name": "치과",
+"genrank": true,
+"shops": 19672,
+"pool": [
+51
+],
+"rule": "심평원 치과의원·치과병원",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-health-dental",
+"reg": [
+"치과의원",
+"치과병원"
+],
+"tax": 19709,
+"join": {
+"districts": 65,
+"names": 1666,
+"share_names": 0.931,
+"share_votes": 0.94,
+"use": "yes"
+}
+},
+{
+"id": 52,
+"key": "services-health-oriental",
+"name": "한의원",
+"genrank": true,
+"shops": 15519,
+"pool": [
+52
+],
+"rule": "심평원 한의원·한방병원",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-health-oriental",
+"reg": [
+"한의원",
+"한방병원"
+],
+"tax": 15577,
+"join": {
+"districts": 65,
+"names": 1616,
+"share_names": 0.917,
+"share_votes": 0.931,
+"use": "yes"
+}
+},
+{
+"id": 53,
+"key": "services-health-dermatology",
+"name": "피부과",
+"genrank": true,
+"shops": 1584,
+"pool": [
+53,
+100
+],
+"rule": "심평원 의원·병원: 상호 또는 피부과 전문의가 가장 많은 곳",
+"coverage": "rule",
+"url": "https://www.genrank.com/ko-kr/c/services-health-dermatology",
+"reg": [
+"의원"
+],
+"join": {
+"districts": 64,
+"names": 1337,
+"share_names": 0.882,
+"share_votes": 0.913,
+"use": "yes"
+}
+},
+{
+"id": 54,
+"key": "services-health-orthopedics",
+"name": "정형외과",
+"genrank": true,
+"shops": 3318,
+"pool": [
+54,
+100,
+102
+],
+"rule": "같은 규칙, 정형외과",
+"coverage": "rule",
+"url": "https://www.genrank.com/ko-kr/c/services-health-orthopedics",
+"reg": [
+"의원",
+"병원"
+],
+"join": {
+"districts": 64,
+"names": 1296,
+"share_names": 0.909,
+"share_votes": 0.921,
+"use": "yes"
+}
+},
+{
+"id": 55,
+"key": "services-health-ent",
+"name": "이비인후과",
+"genrank": true,
+"shops": 2902,
+"pool": [
+55,
+100
+],
+"rule": "같은 규칙, 이비인후과",
+"coverage": "rule",
+"url": "https://www.genrank.com/ko-kr/c/services-health-ent",
+"reg": [
+"의원"
+],
+"tax": 2811,
+"join": {
+"districts": 62,
+"names": 1061,
+"share_names": 0.888,
+"share_votes": 0.914,
+"use": "yes"
+}
+},
+{
+"id": 56,
+"key": "services-health-pediatrics",
+"name": "소아과",
+"genrank": true,
+"shops": 2504,
+"pool": [
+56,
+100
+],
+"rule": "같은 규칙, 소아청소년과",
+"coverage": "rule",
+"url": "https://www.genrank.com/ko-kr/c/services-health-pediatrics",
+"reg": [
+"의원",
+"병원"
+],
+"join": {
+"districts": 42,
+"names": 803,
+"share_names": 0.883,
+"share_votes": 0.921,
+"use": "yes"
+}
+},
+{
+"id": 57,
+"key": "services-health-ophthalmology",
+"name": "안과",
+"genrank": true,
+"shops": 1822,
+"pool": [
+57
+],
+"rule": "같은 규칙, 안과",
+"coverage": "rule",
+"url": "https://www.genrank.com/ko-kr/c/services-health-ophthalmology",
+"reg": [
+"의원",
+"병원"
+],
+"tax": 1739,
+"join": {
+"districts": 62,
+"names": 895,
+"share_names": 0.859,
+"share_votes": 0.906,
+"use": "yes"
+}
+},
+{
+"id": 58,
+"key": "services-health-obgyn",
+"name": "산부인과",
+"genrank": true,
+"shops": 2016,
+"pool": [
+58,
+100
+],
+"rule": "같은 규칙, 산부인과",
+"coverage": "rule",
+"url": "https://www.genrank.com/ko-kr/c/services-health-obgyn",
+"reg": [
+"의원",
+"병원"
+],
+"tax": 1753,
+"join": {
+"districts": 62,
+"names": 977,
+"share_names": 0.867,
+"share_votes": 0.918,
+"use": "yes"
+}
+},
+{
+"id": 59,
+"key": "services-health-plastic-surgery",
+"name": "성형외과",
+"genrank": true,
+"shops": 1322,
+"pool": [
+53,
+59,
+100
+],
+"rule": "같은 규칙, 성형외과",
+"coverage": "rule",
+"url": "https://www.genrank.com/ko-kr/c/services-health-plastic-surgery",
+"reg": [
+"의원"
+],
+"tax": 1628,
+"join": {
+"districts": 47,
+"names": 694,
+"share_names": 0.816,
+"share_votes": 0.881,
+"use": "yes"
+}
+},
+{
+"id": 60,
+"key": "services-health-urology",
+"name": "비뇨의학과",
+"genrank": true,
+"shops": 1428,
+"pool": [
+60,
+100
+],
+"rule": "같은 규칙, 비뇨의학과",
+"coverage": "rule",
+"url": "https://www.genrank.com/ko-kr/c/services-health-urology",
+"reg": [
+"의원"
+],
+"join": {
+"districts": 58,
+"names": 819,
+"share_names": 0.851,
+"share_votes": 0.895,
+"use": "yes"
+}
+},
+{
+"id": 61,
+"key": "services-health-mental",
+"name": "정신건강의학과 및 심리상담",
+"genrank": true,
+"shops": 2319,
+"pool": [
+61
+],
+"rule": "같은 규칙, 정신건강의학과(심리상담소는 등록부에 없음)",
+"coverage": "rule, counselling centres missing",
+"url": "https://www.genrank.com/ko-kr/c/services-health-mental",
+"reg": [
+"의원",
+"정신병원",
+"병원"
+],
+"join": {
+"districts": 53,
+"names": 981,
+"share_names": 0.812,
+"share_votes": 0.876,
+"use": "yes"
+}
+},
+{
+"id": 62,
+"key": "services-health-checkup",
+"name": "건강검진센터",
+"genrank": true,
+"shops": 0,
+"pool": [
+62,
+100,
+101
+],
+"rule": "종합병원·병원·의원 전체에서 고름",
+"coverage": "shared",
+"url": "https://www.genrank.com/ko-kr/c/services-health-checkup",
+"reg": [],
+"join": {
+"districts": 43,
+"names": 772,
+"share_names": 0.852,
+"share_votes": 0.874,
+"use": "yes"
+}
+},
+{
+"id": 63,
+"key": "services-health-hair-transplant",
+"name": "탈모 및 모발이식 클리닉",
+"genrank": true,
+"shops": 0,
+"pool": [
+53,
+59,
+63,
+100
+],
+"rule": "피부과·성형외과·일반의원과 같은 집단",
+"coverage": "shared",
+"url": "https://www.genrank.com/ko-kr/c/services-health-hair-transplant",
+"reg": [],
+"join": {
+"districts": 32,
+"names": 581,
+"share_names": 0.778,
+"share_votes": 0.831,
+"use": "yes"
+}
+},
+{
+"id": 64,
+"key": "services-health-fertility",
+"name": "난임병원",
+"genrank": true,
+"shops": 0,
+"pool": [
+58,
+64,
+101
+],
+"rule": "산부인과·병원과 같은 집단",
+"coverage": "shared",
+"url": "https://www.genrank.com/ko-kr/c/services-health-fertility",
+"reg": [],
+"join": {
+"districts": 13,
+"names": 155,
+"share_names": 0.845,
+"share_votes": 0.904,
+"use": "yes"
+}
+},
+{
+"id": 65,
+"key": "services-health-obesity",
+"name": "비만 및 다이어트 클리닉",
+"genrank": true,
+"shops": 0,
+"pool": [
+52,
+53,
+65,
+100
+],
+"rule": "일반의원·한의원과 같은 집단",
+"coverage": "shared",
+"url": "https://www.genrank.com/ko-kr/c/services-health-obesity",
+"reg": [],
+"join": {
+"districts": 7,
+"names": 175,
+"share_names": 0.886,
+"share_votes": 0.913,
+"use": "yes"
+}
+},
+{
+"id": 66,
+"key": "services-health-opticians",
+"name": "안경원",
+"genrank": true,
+"shops": 9708,
+"pool": [
+66
+],
+"rule": "G21602 안경렌즈 소매업",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-health-opticians",
+"reg": [
+"안경렌즈 소매업"
+],
+"tax": 9579,
+"join": {
+"districts": 1,
+"names": 33,
+"share_names": 0.485,
+"share_votes": 0.596,
+"use": "no"
+}
+},
+{
+"id": 67,
+"key": "services-care-postpartum",
+"name": "산후조리원 및 산후도우미",
+"genrank": true,
+"shops": 0,
+"pool": [
+58,
+67
+],
+"rule": "등록부에 없음(산부인과 병원 부설만)",
+"coverage": "none",
+"url": "https://www.genrank.com/ko-kr/c/services-care-postpartum",
+"reg": [],
+"join": {
+"districts": 44,
+"names": 514,
+"share_names": 0.161,
+"share_votes": 0.152,
+"use": "no"
+}
+},
+{
+"id": 68,
+"key": "services-care-senior",
+"name": "요양원 및 요양병원",
+"genrank": true,
+"shops": 1275,
+"pool": [
+68
+],
+"rule": "심평원 요양병원(요양원은 등록부에 없음)",
+"coverage": "half: nursing homes missing",
+"url": "https://www.genrank.com/ko-kr/c/services-care-senior",
+"reg": [
+"요양병원"
+],
+"join": {
+"districts": 44,
+"names": 554,
+"share_names": 0.738,
+"share_votes": 0.856,
+"use": "yes"
+}
+},
+{
+"id": 69,
+"key": "services-care-homecare",
+"name": "방문요양 및 간병 서비스",
+"genrank": true,
+"shops": 0,
+"pool": [
+69
+],
+"rule": "등록부에 없음",
+"coverage": "none",
+"url": "https://www.genrank.com/ko-kr/c/services-care-homecare",
+"reg": [],
+"join": {
+"districts": 7,
+"names": 190,
+"share_names": 0.0,
+"share_votes": 0.0,
+"use": "no"
+}
+},
+{
+"id": 70,
+"key": "services-care-childcare",
+"name": "어린이집 및 유치원",
+"genrank": true,
+"shops": 0,
+"pool": [
+70
+],
+"rule": "등록부에 없음",
+"coverage": "none",
+"url": "https://www.genrank.com/ko-kr/c/services-care-childcare",
+"reg": [],
+"join": {
+"districts": 39,
+"names": 1227,
+"share_names": 0.002,
+"share_votes": 0.002,
+"use": "no"
+}
+},
+{
+"id": 71,
+"key": "services-care-funeral",
+"name": "장례식장 및 상조회사",
+"genrank": true,
+"shops": 5022,
+"pool": [
+71
+],
+"rule": "S21001 장례식장 + S21002",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-care-funeral",
+"reg": [
+"장례식장",
+"화장터/묘지/납골당"
+],
+"join": {
+"districts": 39,
+"names": 389,
+"share_names": 0.532,
+"share_votes": 0.6,
+"use": "care"
+}
+},
+{
+"id": 72,
+"key": "services-events-florists",
+"name": "꽃집",
+"genrank": true,
+"shops": 17676,
+"pool": [
+72
+],
+"rule": "G21901 꽃집",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-events-florists",
+"reg": [
+"꽃집"
+],
+"tax": 28618,
+"join": {
+"districts": 61,
+"names": 1717,
+"share_names": 0.484,
+"share_votes": 0.502,
+"use": "no"
+}
+},
+{
+"id": 73,
+"key": "services-events-photography",
+"name": "사진 스튜디오",
+"genrank": true,
+"shops": 20398,
+"pool": [
+73
+],
+"rule": "M11301 사진촬영업",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-events-photography",
+"reg": [
+"사진촬영업"
+],
+"tax": 22374,
+"join": {
+"districts": 59,
+"names": 1460,
+"share_names": 0.575,
+"share_votes": 0.62,
+"use": "care"
+}
+},
+{
+"id": 74,
+"key": "services-events-wedding",
+"name": "웨딩플래너 및 웨딩홀",
+"genrank": true,
+"shops": 2549,
+"pool": [
+74
+],
+"rule": "S21101 예식장업 + S21105 결혼 상담",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-events-wedding",
+"reg": [
+"결혼 상담 서비스업",
+"예식장업"
+],
+"join": {
+"districts": 54,
+"names": 695,
+"share_names": 0.292,
+"share_votes": 0.381,
+"use": "no"
+}
+},
+{
+"id": 75,
+"key": "services-events-catering",
+"name": "케이터링 업체",
+"genrank": true,
+"shops": 0,
+"pool": [
+1,
+75
+],
+"rule": "등록부에 따로 없음",
+"coverage": "none",
+"url": "https://www.genrank.com/ko-kr/c/services-events-catering",
+"reg": [],
+"join": {
+"districts": 6,
+"names": 158,
+"share_names": 0.253,
+"share_votes": 0.276,
+"use": "no"
+}
+},
+{
+"id": 76,
+"key": "services-events-banquet",
+"name": "돌잔치 및 연회장",
+"genrank": true,
+"shops": 0,
+"pool": [
+1,
+76
+],
+"rule": "I20702 뷔페와 같은 집단",
+"coverage": "shared",
+"url": "https://www.genrank.com/ko-kr/c/services-events-banquet",
+"reg": [],
+"join": {
+"districts": 3,
+"names": 89,
+"share_names": 0.281,
+"share_votes": 0.308,
+"use": "no"
+}
+},
+{
+"id": 77,
+"key": "services-home-cleaning",
+"name": "청소업체",
+"genrank": true,
+"shops": 24040,
+"pool": [
+77
+],
+"rule": "N10201 건축물 일반 청소업",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-home-cleaning",
+"reg": [
+"건축물 일반 청소업"
+],
+"join": {
+"districts": 47,
+"names": 1051,
+"share_names": 0.127,
+"share_votes": 0.126,
+"use": "no"
+}
+},
+{
+"id": 78,
+"key": "services-home-remodeling",
+"name": "인테리어 및 리모델링 업체",
+"genrank": true,
+"shops": 23517,
+"pool": [
+78
+],
+"rule": "M11201 인테리어 디자인업",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-home-remodeling",
+"reg": [
+"인테리어 디자인업"
+],
+"join": {
+"districts": 43,
+"names": 1248,
+"share_names": 0.217,
+"share_votes": 0.219,
+"use": "no"
+}
+},
+{
+"id": 79,
+"key": "services-home-hvac",
+"name": "냉난방 및 에어컨 설치업체",
+"genrank": true,
+"shops": 0,
+"pool": [
+79,
+123
+],
+"rule": "등록부에 없음(S20501 가전제품 수리업에 일부)",
+"coverage": "poor",
+"url": "https://www.genrank.com/ko-kr/c/services-home-hvac",
+"reg": [],
+"join": {
+"districts": 26,
+"names": 592,
+"share_names": 0.211,
+"share_votes": 0.212,
+"use": "no"
+}
+},
+{
+"id": 80,
+"key": "services-home-laundry",
+"name": "세탁 서비스",
+"genrank": true,
+"shops": 24664,
+"pool": [
+80
+],
+"rule": "S20901 세탁소 + S20902 셀프 빨래방",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-home-laundry",
+"reg": [
+"세탁소",
+"셀프 빨래방"
+],
+"tax": 26131,
+"join": {
+"districts": 19,
+"names": 521,
+"share_names": 0.603,
+"share_votes": 0.617,
+"use": "care"
+}
+},
+{
+"id": 81,
+"key": "services-home-roofing",
+"name": "지붕 공사업체",
+"genrank": true,
+"shops": 0,
+"pool": [
+78,
+81
+],
+"rule": "등록부에 없음(인테리어에 일부)",
+"coverage": "none",
+"url": "https://www.genrank.com/ko-kr/c/services-home-roofing",
+"reg": [],
+"join": {
+"districts": 9,
+"names": 189,
+"share_names": 0.0,
+"share_votes": 0.0,
+"use": "no"
+}
+},
+{
+"id": 82,
+"key": "services-home-electrical",
+"name": "전기 공사업체",
+"genrank": true,
+"shops": 0,
+"pool": [
+82
+],
+"rule": "등록부에 없음",
+"coverage": "none",
+"url": "https://www.genrank.com/ko-kr/c/services-home-electrical",
+"reg": [],
+"join": {
+"districts": 6,
+"names": 173,
+"share_names": 0.087,
+"share_votes": 0.08,
+"use": "no"
+}
+},
+{
+"id": 83,
+"key": "services-home-plumbing",
+"name": "배관 및 수도 설비업체",
+"genrank": true,
+"shops": 0,
+"pool": [
+83
+],
+"rule": "등록부에 없음",
+"coverage": "none",
+"url": "https://www.genrank.com/ko-kr/c/services-home-plumbing",
+"reg": [],
+"join": {
+"districts": 3,
+"names": 69,
+"share_names": 0.101,
+"share_votes": 0.101,
+"use": "no"
+}
+},
+{
+"id": 84,
+"key": "services-home-pest-control",
+"name": "방역 및 해충방제 업체",
+"genrank": true,
+"shops": 4412,
+"pool": [
+84
+],
+"rule": "N10203 소독·방제",
+"coverage": "exact",
+"url": "https://www.genrank.com/ko-kr/c/services-home-pest-control",
+"reg": [
+"소독; 구충 및 방제 서비스업"
+],
+"join": {
+"districts": 3,
+"names": 78,
+"share_names": 0.423,
+"share_votes": 0.448,
+"use": "no"
+}
+},
+{
+"id": 85,
+"key": "services-home-move-in",
+"name": "입주 시공 및 사전점검",
+"genrank": true,
+"shops": 0,
+"pool": [
+77,
+85
+],
+"rule": "N10201과 같은 집단(입주청소)",
+"coverage": "shared",
+"url": "https://www.genrank.com/ko-kr/c/services-home-move-in",
+"reg": [],
+"join": {
+"districts": 2,
+"names": 48,
+"share_names": 0.062,
+"share_votes": 0.057,
+"use": "no"
+}
+},
+{
+"id": 86,
+"key": "services-logistics-moving",
+"name": "이삿짐센터",
+"genrank": true,
+"shops": 0,
+"pool": [
+86
+],
+"rule": "등록부에 없음",
+"coverage": "none",
+"url": "https://www.genrank.com/ko-kr/c/services-logistics-moving",
+"reg": [],
+"join": {
+"districts": 26,
+"names": 528,
+"share_names": 0.0,
+"share_votes": 0.0,
+"use": "no"
+}
+},
+{
+"id": 100,
+"key": "clinic-general",
+"name": "그 밖의 의원(내과·가정의학과·일반의 등)",
+"genrank": false,
+"shops": 16634,
+"reg": [
+"의원"
+]
+},
+{
+"id": 101,
+"key": "hospital-general",
+"name": "종합병원·병원",
+"genrank": false,
+"shops": 865,
+"reg": [
+"병원",
+"종합병원",
+"상급종합"
+]
+},
+{
+"id": 102,
+"key": "services-health-rehab",
+"name": "재활의학과·마취통증의학과·신경외과 의원",
+"genrank": false,
+"shops": 3242,
+"reg": [
+"의원",
+"병원"
+]
+},
+{
+"id": 103,
+"key": "health-public",
+"name": "보건소·보건지소·조산원",
+"genrank": false,
+"shops": 3461,
+"reg": [
+"보건진료소",
+"보건지소",
+"보건소",
+"조산원",
+"보건의료원"
+]
+},
+{
+"id": 104,
+"key": "pharmacy",
+"name": "약국",
+"genrank": false,
+"shops": 24543,
+"reg": [
+"약국"
+],
+"tax": 25830
+},
+{
+"id": 105,
+"key": "edu-general",
+"name": "입시·교과학원(수학·영어 상호 제외)",
+"genrank": false,
+"shops": 31147,
+"reg": [
+"입시·교과학원"
+]
+},
+{
+"id": 106,
+"key": "edu-other",
+"name": "그 밖의 교육",
+"genrank": false,
+"shops": 36496,
+"reg": [
+"기타 교육지원 서비스업",
+"그 외 기타 교육기관",
+"교육컨설팅업",
+"기타 예술/스포츠 교육기관",
+"레크리에이션 교육기관",
+"직원 훈련기관",
+"컴퓨터 학원",
+"청소년 수련시설",
+"사회교육시설"
+]
+},
+{
+"id": 107,
+"key": "shop-convenience",
+"name": "편의점",
+"genrank": false,
+"shops": 55825,
+"reg": [
+"편의점"
+],
+"tax": 51545
+},
+{
+"id": 108,
+"key": "shop-super",
+"name": "슈퍼마켓·종합소매",
+"genrank": false,
+"shops": 70355,
+"reg": [
+"슈퍼마켓",
+"그 외 기타 종합 소매업"
+]
+},
+{
+"id": 109,
+"key": "shop-food",
+"name": "식료품·음료·담배",
+"genrank": false,
+"shops": 90840,
+"reg": [
+"채소/과일 소매업",
+"정육점",
+"건강보조식품 소매업",
+"반찬/식료품 소매업",
+"수산물 소매업",
+"건어물/젓갈 소매업",
+"담배/전자담배 소매업",
+"곡물/곡분 소매업",
+"생수/음료 소매업",
+"가축 사료 소매업",
+"주류 소매업",
+"우유 소매업"
+]
+},
+{
+"id": 110,
+"key": "shop-fashion",
+"name": "의류·신발·잡화·귀금속",
+"genrank": false,
+"shops": 135043,
+"reg": [
+"기타 의류 소매업",
+"여성 의류 소매업",
+"시계/귀금속 소매업",
+"침구류/커튼 소매업",
+"남성 의류 소매업",
+"신발 소매업",
+"액세서리/잡화 소매업",
+"유아용 의류 소매업",
+"가방 소매업",
+"실/섬유제품 소매업",
+"한복 소매업",
+"가발 소매업"
+]
+},
+{
+"id": 111,
+"key": "shop-beauty",
+"name": "화장품·의료기기",
+"genrank": false,
+"shops": 33842,
+"reg": [
+"화장품 소매업",
+"의료기기 소매업"
+]
+},
+{
+"id": 112,
+"key": "shop-electronics",
+"name": "가전·통신·사무기기",
+"genrank": false,
+"shops": 37006,
+"reg": [
+"핸드폰 소매업",
+"가전제품 소매업",
+"컴퓨터/소프트웨어 소매업",
+"사무기기 소매업",
+"사진기/기타 광학기기 소매업"
+]
+},
+{
+"id": 113,
+"key": "shop-home",
+"name": "가구·철물·생활용품",
+"genrank": false,
+"shops": 51873,
+"reg": [
+"철물/공구 소매업",
+"주방/가정용품 소매업",
+"가구 소매업",
+"전기용품/조명장치 소매업",
+"벽지/장판/마루 소매업",
+"기타 건설/건축자재 소매업",
+"악기 소매업",
+"건설/건축자재 소매업"
+]
+},
+{
+"id": 114,
+"key": "shop-leisure",
+"name": "서점·문구·운동·장난감",
+"genrank": false,
+"shops": 35911,
+"reg": [
+"운동용품 소매업",
+"문구/회화용품 소매업",
+"서점",
+"장난감 소매업",
+"자전거 소매업",
+"음반/비디오물 소매업"
+]
+},
+{
+"id": 115,
+"key": "shop-pet",
+"name": "애완동물·용품",
+"genrank": false,
+"shops": 9615,
+"reg": [
+"애완동물/애완용품 소매업"
+]
+},
+{
+"id": 116,
+"key": "shop-car",
+"name": "자동차·모터사이클 부품",
+"genrank": false,
+"shops": 13103,
+"reg": [
+"자동차 부품 소매업",
+"모터사이클 수리업",
+"모터사이클 및 부품 소매업"
+]
+},
+{
+"id": 117,
+"key": "shop-other",
+"name": "그 밖의 소매·중고",
+"genrank": false,
+"shops": 35196,
+"reg": [
+"그 외 기타 상품 전문 소매업",
+"중고 상품 소매업",
+"예술품 소매업",
+"기념품점"
+]
+},
+{
+"id": 118,
+"key": "fuel",
+"name": "주유소·충전소·연료",
+"genrank": false,
+"shops": 19664,
+"reg": [
+"주유소",
+"가정용 연료 소매업",
+"가스 충전소"
+]
+},
+{
+"id": 119,
+"key": "stay",
+"name": "숙박",
+"genrank": false,
+"shops": 78491,
+"reg": [
+"펜션",
+"여관/모텔",
+"기숙사/고시원",
+"호텔/리조트",
+"그 외 기타 숙박업"
+]
+},
+{
+"id": 120,
+"key": "canteen",
+"name": "구내식당",
+"genrank": false,
+"shops": 7284,
+"reg": [
+"구내식당"
+]
+},
+{
+"id": 121,
+"key": "play",
+"name": "노래방·PC방·당구장·오락",
+"genrank": false,
+"shops": 53736,
+"reg": [
+"노래방",
+"복권 발행/판매업",
+"PC방",
+"기타 오락장",
+"기타 오락관련 서비스업",
+"전자 게임장",
+"수상/해양 레저업",
+"낚시터 운영업",
+"바둑/장기/체스 경기 운영업",
+"비디오방"
+]
+},
+{
+"id": 122,
+"key": "sports-other",
+"name": "그 밖의 스포츠시설",
+"genrank": false,
+"shops": 20805,
+"reg": [
+"당구장",
+"테니스장",
+"기타 스포츠시설 운영업",
+"탁구장",
+"볼링장",
+"수영장",
+"스쿼시/라켓볼장"
+]
+},
+{
+"id": 123,
+"key": "repair-home",
+"name": "컴퓨터·가전·생활용품 수리",
+"genrank": false,
+"shops": 39662,
+"reg": [
+"가전제품 수리업",
+"그 외 기타 개인/가정용품 수리업",
+"컴퓨터/노트북/프린터 수리업",
+"의류/이불 수선업",
+"핸드폰/통신장비 수리업",
+"가죽/가방/신발 수선업",
+"시계/귀금속/악기 수리업"
+]
+},
+{
+"id": 124,
+"key": "office",
+"name": "사무·전문 서비스(광고·컨설팅·엔지니어링·디자인·대여·여행사)",
+"genrank": false,
+"shops": 280592,
+"reg": [
+"경영 컨설팅업",
+"광고 대행업",
+"명함/간판/광고물 제작",
+"시각 디자인업",
+"여행사",
+"전시/컨벤션/행사 대행 서비스업",
+"기타 엔지니어링 서비스업",
+"고용 알선업",
+"사업시설 유지·관리 서비스업",
+"건물 및 토목 엔지니어링 서비스업",
+"광고물 설계/제작업",
+"임시/일용 인력 공급업"
+]
+},
+{
+"id": 125,
+"key": "personal-other",
+"name": "그 밖의 개인 서비스",
+"genrank": false,
+"shops": 2923,
+"reg": [
+"유사 의료업"
+]
+}
+]

@@ -1,0 +1,3 @@
+# 화면이 읽지 않는 파일은 올리지 않는다
+d/needs.json
+d/needs_sources.json

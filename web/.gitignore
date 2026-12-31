@@ -1,0 +1,19 @@
+node_modules
+.raw
+.wrangler
+.dev.vars
+.tmp
+# GenRank 자료는 저장소에 올리지 않습니다(약관). dev/ 의 스크립트로 자기 키를 써서 만듭니다.
+server-data/
+.data
+__pycache__
+server-data
+.tmp*
+# 자료는 크기와 약관 때문에 강남구 견본만 올립니다(dev/add-sample.sh)
+public/g/
+public/d/
+public/still/
+public/og/
+public/e/
+shots/
+video/

@@ -1,0 +1,11 @@
+<!doctype html><meta charset=utf-8><link rel=icon href="data:,"><style>html,body{margin:0;background:#000;height:100%}canvas{width:100vw;height:100vh;display:block}</style><canvas id=c></canvas>
+<script type=module>
+import { Night } from "/lib/night.js"; import { world } from "/lib/geo.js";
+const c=document.getElementById("c"); window.world=world;
+try { const n=window.n=new Night(c); n.resize(innerWidth*devicePixelRatio,innerHeight*devicePixelRatio); await n.loadCountry(); window.ready=1;
+
+const W=new Worker("/lib/city-worker.js",{type:"module"}),Q=new Map();let no=0;W.onmessage=({data})=>{const[a,b]=Q.get(data.id);Q.delete(data.id);data.ok?a(data.result):b(new Error(data.error))};W.onerror=e=>console.log("worker",e.message);window.ask=(op,args)=>new Promise((a,b)=>{Q.set(++no,[a,b]);W.postMessage({id:no,op,args})});
+window.city=async(district,trade,dial)=>{const{City}=await import("/lib/city.js");const D=await(await fetch("/d/districts.json")).json();if(n.city?.id!==district){const c=await ask("load",{district});n.city=new City(n,c,D.districts.findIndex(d=>d.id===district));n.city.id=district}if(n.city.t?.key!==trade)n.city.setTrade(await ask("trade",{district,trade}));n.city.setDial(dial,true);n.city.fade=1};
+window.settle=async(cam,look)=>{Object.assign(n.cam,cam);if(look?.city){await city(...look.city)};Object.assign(n.look,look||{});for(let i=0;i<400;i++){n.render(.1);await new Promise(r=>setTimeout(r,8));if(i>25&&![...n.tiles.values(),...n.mids.values()].includes(null))break}for(let i=0;i<12;i++)n.render(.1);n.render(0);await new Promise(r=>requestAnimationFrame(()=>{n.render(0);r()}));};
+} catch(e){window.err=String(e.stack||e)}
+</script>

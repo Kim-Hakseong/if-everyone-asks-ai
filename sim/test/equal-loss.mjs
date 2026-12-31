@@ -1,0 +1,9 @@
+// does the equal loss of all unnamed shops hold when older people ask AI less (source: Seoul survey), or when far named shops are ignored (assumption)?
+import { createEngine } from '../src/sim.js'; import { real, has, getMeta } from './real.js'
+const ids = getMeta().districts.filter(d => has(d.id)).map(d => d.id), q = (a, f) => a[Math.round(f * (a.length - 1))], e = createEngine(), rows = []
+for (const id of ids) { e.load(id, real(id), { maxCells: 600 }); const D = getMeta().districts.find(d => d.id === id)
+  for (const k of ['places-cafes', 'services-health-dental', 'services-health-ophthalmology', 'services-pets-vets', 'services-beauty-nails', 'services-fitness-gyms']) for (const [n, params] of [['plain', {}], ['age', { ageGap: .19 }], ['reach 3 km', { reach: 3000 }], ['reach 1 km', { reach: 1000 }]]) { let r; try { r = e.run({ district: id, trade: k, share: .25, params }) } catch { continue } if (!r.totals.namedShops) continue
+    const l = []; r.ratio.forEach((v, i) => { if (!r.named[i]) l.push(1 - v) }); l.sort((a, b) => a - b); if (l.length < 20) continue; rows.push({ id, k, n, lo: q(l, .05), mid: q(l, .5), hi: q(l, .95), below: r.totals.below }) } e.unload(id) }
+const med = a => { a = [...a].sort((x, y) => x - y); return a.length ? q(a, .5) : NaN }
+console.log(ids.length, 'districts, dial 25 %: customers lost by unnamed shops, 5th / 50th / 95th shop, median over districts; share below costs')
+for (const n of ['plain', 'age', 'reach 3 km', 'reach 1 km']) for (const k of [...new Set(rows.map(r => r.k))]) { const s = rows.filter(r => r.n === n && r.k === k); console.log(n.padEnd(11), k.padEnd(32), s.length, ['lo', 'mid', 'hi'].map(c => (100 * med(s.map(r => r[c]))).toFixed(1)).join(' / '), ' spread', (100 * med(s.map(r => r.hi - r.lo))).toFixed(1), 'pp; below', (100 * med(s.map(r => r.below))).toFixed(1)) }

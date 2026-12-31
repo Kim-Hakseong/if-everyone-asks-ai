@@ -1,0 +1,12 @@
+{
+  "name": "if-everyone-asks-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "node dev/server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "deploy": "node dev/strip-named.mjs && npx --yes wrangler@4 deploy && node dev/seed.mjs --no-key"
+  }
+}

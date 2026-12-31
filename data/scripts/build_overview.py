@@ -1,0 +1,8 @@
+"""first view of the whole country: shops counted in cells of 0.005 x 0.004 degrees (about 440 m) -> ../web/public/d/overview.bin
+"OVR1", u32 n, f64 lon0, f64 lat0, f32 step lon, f32 step lat; Uint16 cx[n], Uint16 cy[n], Uint16 shops[n] (each padded to 4 bytes), Uint8 biggest group[n] (0 food and cafes, 1 other shops, 2 beauty, 3 medical, 4 education, 5 other services), sorted by count, biggest first: a client that wants fewer points takes the first k."""
+import duckdb,numpy as np,struct,gzip
+c=duckdb.connect(); c.execute("set threads=4")
+r=c.execute("""with g as (select floor((lon-124)/0.005)::int cx,floor((lat-33)/0.004)::int cy, case when trade<=5 then 0 when k like 'services-beauty%' then 2 when k like 'services-health%' or k in('clinic-general','hospital-general','pharmacy','health-public','services-care-senior') then 3 when k like '%education%' or k like 'edu%' or k='places-study-cafes' then 4 when k like 'shop%' then 1 else 5 end g from 'tmp/master.parquet'),
+ h as (select cx,cy,g,count(*) n from g group by all) select cx,cy,sum(n)::int n,arg_max(g,n)::int g from h group by 1,2 order by 3 desc,1,2""").fetchnumpy()
+n=len(r['n']); p=lambda b:b+b'\0'*(-len(b)%4); b=struct.pack('<4sIddff',b'OVR1',n,124.,33.,.005,.004)+p(r['cx'].astype('<u2').tobytes())+p(r['cy'].astype('<u2').tobytes())+p(np.minimum(r['n'],65535).astype('<u2').tobytes())+p(r['g'].astype('u1').tobytes())
+open('../web/public/d/overview.bin','wb').write(b); s=np.cumsum(r['n'])/r['n'].sum(); print(n,'cells',len(b),'bytes',len(gzip.compress(b)),'gzip; shops',r['n'].sum(),'max',r['n'].max(),'cells for half of all shops',int((s<.5).sum()),'90%',int((s<.9).sum()))
